@@ -53,3 +53,9 @@ Compile the program:
 
 ```bash
 g++ suliman_main.cpp other.cpp -o image_processor
+```
+## Program Demo
+
+### Image Processing Menu
+
+![Image Processing Menu](screenshots/menu-demo.png)
